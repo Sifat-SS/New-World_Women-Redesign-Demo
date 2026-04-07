@@ -1,3 +1,6 @@
 dist
 node_modules
 gen
+.agents/
+skills/
+skills-lock.json
