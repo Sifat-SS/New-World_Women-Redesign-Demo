@@ -21,8 +21,8 @@ Modernize the **New World Women** sanctuary by focusing on **empowerment, commun
 
 ## 4. Current State (Baton)
 
-- **Active Task**: Generating Home Screen mockup in Stitch.
-- **Next Task**: Build Loop iteration 1 (About Page).
+- **Active Task**: Final Polish & Deployment Prep.
+- **Next Task**: Fix mobile logo background mismatch.
 
 ## 5. Creative Freedom (Backlog)
 
@@ -36,7 +36,7 @@ Modernize the **New World Women** sanctuary by focusing on **empowerment, commun
 ## 6. Site Roadmap
 
 1. [x] Phase 1: Research & Token Extraction
-2. [/] Phase 2: Foundation (DESIGN.md, SITE.md)
-3. [ ] Phase 3: Home Page Generation (Baseline)
-4. [ ] Phase 4: Build Loop Iterations (About, Join, Resources)
-5. [ ] Phase 5: Final Review & Delivery
+2. [x] Phase 2: Foundation (DESIGN.md, SITE.md, Netlify config)
+3. [x] Phase 3: Home & Content (Redesign folder completed)
+4. [x] Phase 4: GitHub & Security (Boilerplate removed, Tools untracked)
+5. [/] Phase 5: Deployment & Final Polish (Netlify ready, Logo fix pending)
