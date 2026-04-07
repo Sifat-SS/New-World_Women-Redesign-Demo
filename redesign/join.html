@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Join the Sisterhood | New World Women</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Alata&amp;family=Manrope:wght@300;400;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#514349",
+                        "on-tertiary-fixed-variant": "#5c4300",
+                        "error": "#ba1a1a",
+                        "secondary": "#795900",
+                        "surface-container": "#f3ede7",
+                        "inverse-surface": "#33302c",
+                        "surface": "#fff8f2",
+                        "surface-tint": "#89496e",
+                        "surface-container-highest": "#e8e1dc",
+                        "primary-fixed-dim": "#ffafd9",
+                        "tertiary-fixed-dim": "#f6be39",
+                        "on-primary-fixed-variant": "#6e3255",
+                        "secondary-container": "#fdc6d4",
+                        "tertiary-container": "#483400",
+                        "surface-container-high": "#eee7e1",
+                        "secondary-fixed-dim": "#eeb8c6",
+                        "outline": "#837379",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#ffd8ea",
+                        "background": "#fff8f2",
+                        "on-tertiary-fixed": "#261a00",
+                        "on-tertiary-container": "#cb9809",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#2e2000",
+                        "on-secondary-fixed-variant": "#623b47",
+                        "on-secondary-fixed": "#30111c",
+                        "inverse-on-surface": "#f6f0ea",
+                        "surface-container-low": "#f9f2ec",
+                        "surface-dim": "#dfd9d3",
+                        "outline-variant": "#d5c2c9",
+                        "on-background": "#1e1b18",
+                        "on-surface": "#1e1b18",
+                        "on-error": "#ffffff",
+                        "primary-container": "#5b2245",
+                        "surface-variant": "#e8e1dc",
+                        "primary": "#410b2f",
+                        "on-primary-fixed": "#390528",
+                        "tertiary-fixed": "#ffdfa0",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffd9e2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#79505c",
+                        "inverse-primary": "#ffafd9",
+                        "on-primary-container": "#d489b1",
+                        "surface-bright": "#fff8f2",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Playfair Display", "serif"],
+                        "body": ["Alata", "Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .text-shadow-gold {
+            text-shadow: 0 0 15px rgba(212, 160, 23, 0.2);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-[#FFF8F2] text-on-surface font-body selection:bg-tertiary-fixed selection:text-tertiary-container">
+    <!-- Header (TopAppBar) -->
+    <header
+        class="fixed top-0 w-full z-50 bg-[#FFF8F2]/90 backdrop-blur-xl px-8 h-24 transition-all duration-300 shadow-sm shadow-primary/5">
+        <div class="flex justify-between items-center h-full max-w-7xl mx-auto">
+            <img src="logo.png" alt="New World Women Logo" class="h-20 w-auto cursor-pointer"
+                onclick="window.location.href='index.html'">
+            <nav class="hidden md:flex items-center gap-12 font-label uppercase tracking-[0.2em] text-sm font-bold">
+                <a class="text-[#410b2f]/60 hover:text-[#795900] transition-colors" href="index.html">Home</a>
+                <a class="text-[#410b2f]/60 hover:text-[#795900] transition-colors" href="about.html">About</a>
+                <a class="text-[#795900] border-b-2 border-[#795900] pb-1" href="join.html">Join</a>
+                <a class="text-[#410b2f]/60 hover:text-[#795900] transition-colors" href="resources.html">Resources</a>
+            </nav>
+            <div class="flex items-center gap-6">
+                <button
+                    class="bg-primary text-white px-8 py-2 rounded-full font-label text-xs uppercase tracking-[0.2em] font-bold hover:bg-secondary hover:scale-105 active:scale-95 transition-all duration-300 shadow-lg shadow-primary/10"
+                    onclick="window.location.href='join.html'">
+                    Enter Circle
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="pt-24 overflow-x-hidden">
+        <!-- Hero Section -->
+        <section class="relative px-6 py-20 lg:py-40 flex flex-col items-center text-center max-w-7xl mx-auto">
+            <div class="absolute -top-20 -z-10 w-[800px] h-[800px] bg-secondary-container/10 rounded-full blur-[120px]">
+            </div>
+            <h1 class="font-headline text-4xl md:text-7xl lg:text-8xl text-primary tracking-tight mb-8 leading-[1]">
+                Find Your Place in <br /><span class="italic text-primary-container">the Circle</span>
+            </h1>
+            <p class="font-body text-lg md:text-2xl text-on-surface-variant max-w-3xl leading-relaxed opacity-80">
+                Choose the level of connection and wisdom that honors your current journey. A sacred space designed for
+                modern women seeking depth, sovereignty, and shared growth.
+            </p>
+            <div
+                class="mt-16 w-full max-w-5xl h-[300px] md:h-[600px] rounded-2xl overflow-hidden shadow-2xl relative group">
+                <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                    data-alt="peaceful interior of a modern sanctuary with soft sunlight filtering through sheer curtains and wooden furniture"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv0lxPQLJ2luUOBG_5eUr4DG3YKLb3swOK1mkADIRI-hm0WSlO3mSeLlZSORxE_iAfkejd-XMi2cALgQghYkqKAxplf317M6Cy5h0iRN8Ngf6eFryGPjcicUL9Y8gJmxjVzARvn9zH6pxSNiq8m7uUMvxOoY980EHMKDGkGj8ZZj_k-nO2cFWhYFH8ZrrRpgLkmlnPOykoxZLQtxAJyQAket_0gVmzCn789SrAaugtuh2gPNA5iit9GAOH0nTdFof9hGrhr7jgxxTy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+            </div>
+        </section>
+        <!-- Membership Tiers -->
+        <section id="membership-tiers" class="px-6 py-20 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                <!-- Tier 1 -->
+                <div
+                    class="bg-surface-container-low p-10 rounded-xl flex flex-col hover:translate-y-[-8px] transition-transform duration-500">
+                    <span class="font-label uppercase tracking-widest text-xs text-secondary mb-4">Foundation</span>
+                    <h3 class="font-headline text-3xl text-primary mb-2">Sisterhood Member</h3>
+                    <p class="text-primary font-bold text-4xl mb-8">$29<span
+                            class="text-base font-normal text-on-surface-variant">/mo</span></p>
+                    <ul class="space-y-4 mb-12 flex-grow">
+                        <li class="flex items-start gap-3 text-on-surface-variant">
+                            <span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+                            <span>Access to Monthly Virtual Gathering</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-on-surface-variant">
+                            <span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+                            <span>Weekly Wisdom Newsletter</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-on-surface-variant">
+                            <span class="material-symbols-outlined text-secondary text-xl">check_circle</span>
+                            <span>Digital Ritual Library</span>
+                        </li>
+                    </ul>
+                    <button
+                        class="w-full py-4 rounded-full bg-[#D4A017] text-white font-bold hover:shadow-[0_0_15px_rgba(212,160,23,0.4)] transition-all uppercase tracking-widest text-sm">Join
+                        Now</button>
+                </div>
+                <!-- Tier 2 (Featured) -->
+                <div
+                    class="bg-primary-container text-on-primary p-10 rounded-xl flex flex-col relative scale-105 shadow-2xl ring-2 ring-[#D4A017]">
+                    <div
+                        class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#D4A017] text-primary px-6 py-1 rounded-full text-xs font-bold uppercase tracking-tighter">
+                        Most Popular</div>
+                    <span
+                        class="font-label uppercase tracking-widest text-xs text-on-primary-container mb-4">Deepening</span>
+                    <h3 class="font-headline text-3xl mb-2 text-surface-container-lowest">Wisdom Circle</h3>
+                    <p class="font-bold text-4xl mb-8 text-[#D4A017]">$79<span
+                            class="text-base font-normal text-on-primary-container">/mo</span></p>
+                    <ul class="space-y-4 mb-12 flex-grow">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-[#D4A017] text-xl">stars</span>
+                            <span>VIP Monthly Workshops</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-[#D4A017] text-xl">stars</span>
+                            <span>Full Archival Access (All Past Sessions)</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-[#D4A017] text-xl">stars</span>
+                            <span>Private Discord Sanctuary Forum</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-[#D4A017] text-xl">stars</span>
+                            <span>Priority Registration for Local Circles</span>
+                        </li>
+                    </ul>
+                    <button
+                        class="w-full py-4 rounded-full bg-[#D4A017] text-primary font-bold hover:bg-white transition-all uppercase tracking-widest text-sm">Join
+                        the Circle</button>
+                </div>
+                <!-- Tier 3 -->
+                <div
+                    class="bg-surface-container-low p-10 rounded-xl flex flex-col hover:translate-y-[-8px] transition-transform duration-500">
+                    <span class="font-label uppercase tracking-widest text-xs text-[#D4A017] mb-4">Ascension</span>
+                    <h3 class="font-headline text-3xl text-primary mb-2">Sovereignty Council</h3>
+                    <p class="text-primary font-bold text-4xl mb-8">$199<span
+                            class="text-base font-normal text-on-surface-variant">/mo</span></p>
+                    <ul class="space-y-4 mb-12 flex-grow">
+                        <li class="flex items-start gap-3 text-on-surface-variant">
+                            <span class="material-symbols-outlined text-[#D4A017] text-xl">verified</span>
+                            <span>Monthly 1-on-1 Mentorship Call</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-on-surface-variant">
+                            <span class="material-symbols-outlined text-[#D4A017] text-xl">verified</span>
+                            <span>Priority Access to Annual Retreats</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-on-surface-variant">
+                            <span class="material-symbols-outlined text-[#D4A017] text-xl">verified</span>
+                            <span>Executive Leadership Coaching Circle</span>
+                        </li>
+                    </ul>
+                    <button
+                        class="w-full py-4 rounded-full border-2 border-[#D4A017] text-[#D4A017] font-bold hover:bg-[#D4A017] hover:text-white transition-all uppercase tracking-widest text-sm">Apply
+                        for Council</button>
+                </div>
+            </div>
+        </section>
+        <!-- Comparison Table -->
+        <section class="px-6 py-24 bg-surface-container">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="font-headline text-4xl text-primary text-center mb-16">Compare the Journeys</h2>
+                <div class="glass rounded-xl overflow-hidden">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-primary/5">
+                                <th class="p-6 font-headline text-primary">Benefits</th>
+                                <th
+                                    class="p-6 font-label uppercase tracking-widest text-xs text-on-surface-variant text-center">
+                                    Sisterhood</th>
+                                <th class="p-6 font-label uppercase tracking-widest text-xs text-primary text-center">
+                                    Wisdom</th>
+                                <th class="p-6 font-label uppercase tracking-widest text-xs text-[#D4A017] text-center">
+                                    Council</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-on-surface-variant">
+                            <tr class="bg-white/40">
+                                <td class="p-6 border-b border-primary/5">Monthly Virtual Gatherings</td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b border-primary/5">Private Forum Access</td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-outline-variant">close</span></td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                            </tr>
+                            <tr class="bg-white/40">
+                                <td class="p-6 border-b border-primary/5">Archival Wisdom Library</td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-outline-variant">remove</span></td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-6 border-b border-primary/5">1-on-1 Mentorship</td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-outline-variant">close</span></td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-outline-variant">close</span></td>
+                                <td class="p-6 border-b border-primary/5 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                            </tr>
+                            <tr class="bg-white/40">
+                                <td class="p-6">Priority Retreat Access</td>
+                                <td class="p-6 text-center"><span
+                                        class="material-symbols-outlined text-outline-variant">close</span></td>
+                                <td class="p-6 text-center"><span
+                                        class="material-symbols-outlined text-outline-variant">remove</span></td>
+                                <td class="p-6 text-center"><span
+                                        class="material-symbols-outlined text-primary">check</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <!-- Community Pledge -->
+        <section class="px-6 py-24 max-w-7xl mx-auto flex flex-col md:flex-row gap-16 md:gap-24 items-center">
+            <div class="w-full md:w-1/2 aspect-square rounded-xl overflow-hidden">
+                <img class="w-full h-full object-cover"
+                    data-alt="diverse group of women sitting in a circle in a sun-drenched minimalist loft sharing a moment of quiet reflection"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSE_rtjFA9XE4xNUPdznMViXmficfyX_3aY53aKNm15AkLOGod1jf-CvJ3wAFj5Dsv-XfEsQffB3E3ER4fg8dCVaFTShWVlsTSVMP1BwunlJtczb1TV8Wvw347KXev_wV_piT4rRX6XQV1WiVEpEaf047A39TeogIvsZ9cE2We9fsWVLOU2_ktA1AecwUICUwtletYI63eRvdyGTpdmZ7U-X0zYQder8HYePG6_6RZoivGnVuwlmWg70J8_AUq05tG4pEWFD4_ZKEO" />
+            </div>
+            <div class="w-full md:w-1/2">
+                <h2 class="font-headline text-4xl text-primary mb-8 leading-tight">Our Sacred Pledge</h2>
+                <div class="space-y-6 text-on-surface-variant leading-relaxed text-lg">
+                    <p>To enter the NWW circle is to commit to a space of radical honesty, profound respect, and
+                        collective upliftment.</p>
+                    <p>We believe that every woman holds a spark of the divine, and our mission is to nurture that spark
+                        until it becomes a steady, guiding flame for her own life and the lives she touches.</p>
+                    <div class="pt-6">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-8 h-[2px] bg-[#D4A017]"></div>
+                            <span class="font-label text-sm uppercase tracking-widest text-[#D4A017]">Honoring Your
+                                Sovereignty</span>
+                        </div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-8 h-[2px] bg-[#D4A017]"></div>
+                            <span class="font-label text-sm uppercase tracking-widest text-[#D4A017]">Confidentiality in
+                                the Circle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ Accordion -->
+        <section class="px-6 py-24 bg-surface-container-low">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="font-headline text-4xl text-primary text-center mb-16">Frequently Asked Wisdom</h2>
+                <div class="space-y-4">
+                    <!-- FAQ 1 -->
+                    <div class="glass rounded-xl overflow-hidden group">
+                        <div
+                            class="p-6 cursor-pointer flex justify-between items-center bg-white/20 hover:bg-white/40 transition-colors">
+                            <h4 class="font-headline text-xl text-primary-container">Can I cancel my membership at any
+                                time?</h4>
+                            <span
+                                class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+                        </div>
+                        <div
+                            class="px-6 py-0 max-h-0 overflow-hidden group-hover:max-h-40 group-hover:py-6 transition-all duration-500 bg-white/10">
+                            <p class="text-on-surface-variant">Yes, our sanctuary is built on freedom. You may pause or
+                                cancel your subscription at any time without any hidden fees or complications.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 2 -->
+                    <div class="glass rounded-xl overflow-hidden group">
+                        <div
+                            class="p-6 cursor-pointer flex justify-between items-center bg-white/20 hover:bg-white/40 transition-colors">
+                            <h4 class="font-headline text-xl text-primary-container">What time zone are the live
+                                sessions in?</h4>
+                            <span
+                                class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+                        </div>
+                        <div
+                            class="px-6 py-0 max-h-0 overflow-hidden group-hover:max-h-40 group-hover:py-6 transition-all duration-500 bg-white/10">
+                            <p class="text-on-surface-variant">Sessions typically alternate between ET and PT to
+                                accommodate our global sisters. All live sessions are recorded and added to the library
+                                within 24 hours.</p>
+                        </div>
+                    </div>
+                    <!-- FAQ 3 -->
+                    <div class="glass rounded-xl overflow-hidden group">
+                        <div
+                            class="p-6 cursor-pointer flex justify-between items-center bg-white/20 hover:bg-white/40 transition-colors">
+                            <h4 class="font-headline text-xl text-primary-container">Is there a scholarship program
+                                available?</h4>
+                            <span
+                                class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+                        </div>
+                        <div
+                            class="px-6 py-0 max-h-0 overflow-hidden group-hover:max-h-40 group-hover:py-6 transition-all duration-500 bg-white/10">
+                            <p class="text-on-surface-variant">We offer a limited number of 'Sovereign Seeds'
+                                scholarships each quarter for sisters facing financial hardship. Contact us for the
+                                application window.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full rounded-t-[2.5rem] mt-20 bg-[#410b2f] dark:bg-[#1e1b18] flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8">
+        <div class="flex flex-col gap-4">
+            <div class="text-lg font-['Playfair_Display'] text-[#D4A017]">NWW</div>
+            <p class="text-[#f9f2ec]/60 max-w-xs font-['Alata'] text-xs uppercase tracking-widest">Designing the digital
+                sanctuary for the modern woman's spiritual and professional evolution.</p>
+        </div>
+        <div class="flex gap-12 text-center md:text-left">
+            <div class="flex flex-col gap-3">
+                <span class="text-[#f9f2ec] font-bold text-xs uppercase tracking-widest mb-2 opacity-40">Explore</span>
+                <a class="text-[#f9f2ec]/80 hover:text-[#ffffff] font-['Alata'] text-sm tracking-wide uppercase"
+                    href="index.html">Home</a>
+                <a class="text-[#f9f2ec]/80 hover:text-[#ffffff] font-['Alata'] text-sm tracking-wide uppercase"
+                    href="about.html">About</a>
+            </div>
+            <div class="flex flex-col gap-3">
+                <span class="text-[#f9f2ec] font-bold text-xs uppercase tracking-widest mb-2 opacity-40">Join</span>
+                <a class="text-[#D4A017] font-['Alata'] text-sm tracking-wide uppercase" href="join.html">Join</a>
+                <a class="text-[#f9f2ec]/80 hover:text-[#ffffff] font-['Alata'] text-sm tracking-wide uppercase"
+                    href="resources.html">Resources</a>
+            </div>
+        </div>
+        <div class="text-[#f9f2ec] text-xs font-['Alata'] tracking-wide uppercase opacity-50 text-center">
+            © 2024 New World Women. All rights reserved.
+        </div>
+    </footer>
+</body>
+
+</html>
